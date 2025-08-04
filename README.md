@@ -1,7 +1,7 @@
 <!-- Profile Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=👨‍💻%20Senior%20Software%20Engineer&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="header"/>
 
-<h1 align="center">Hi there 👋, I'm <span style="color:#00BFFF">Your Name</span></h1>
+<h1 align="center">Hi there 👋</h1>
 <h3 align="center">🚀 Full Stack | DevOps | Cloud | Mentor</h3>
 
 ---
